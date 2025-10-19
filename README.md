@@ -1,7 +1,28 @@
-# Algorithms Implementation Using Python
+# 🧠 Algorithms Implementation Using Python
 
-Common algorithms coded in Python during my mission of learning the basics of algortihms.
-The implementations are done in Python Programming Languages.
+This repository contains implementations of common algorithms in **Python**, created during my journey to understand the fundamentals of algorithmic thinking and problem-solving.
 
-# Contribution
-You can make a contribution too by forking the repository submitting a pull request.
+The goal of this project is to keep learning, practicing, and sharing clean and simple algorithm examples — and **you are welcome to contribute too!**
+
+---
+
+## 📌 Available Algorithms
+
+- ✔️ Searching Algorithms
+- ✔️ Sorting Algorithms
+- ✔️ Divide and Conquer
+- ✔️ Binary-Tree
+- ✔️ Graph
+- ✔️ Inorder-Traversal-of-Binary-Tree
+- ✔️ Lowest-Common-Ancestor
+- ✔️ String*Algorithms *(new)\_
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/skinan/Algorithms-Implementations-Using-Python.git
+```
